@@ -1,331 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Professional portfolio for a Cybersecurity and Criminal Justice student with hands-on IT support, hardware repair, and database development experience.">
-  <title>Portfolio | Cybersecurity & IT</title>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #f3f4f6;
-      --text: #111827;
-      --muted: #374151;
-      --border: #6b7280;
-      --accent: #0f3d7a;
-      --accent-hover: #082b59;
-      --focus: #b45309;
-      --max-width: 960px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      font-size: 1rem;
-      line-height: 1.65;
-    }
-
-    a {
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    a:hover {
-      color: var(--accent-hover);
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 3px solid var(--focus);
-      outline-offset: 3px;
-      border-radius: 3px;
-    }
-
-    .skip-link {
-      position: absolute;
-      left: 1rem;
-      top: -5rem;
-      z-index: 10;
-      padding: 0.75rem 1rem;
-      background: var(--text);
-      color: #fff;
-      text-decoration: none;
-    }
-
-    .skip-link:focus {
-      top: 1rem;
-    }
-
-    header {
-      background: var(--text);
-      color: #fff;
-      padding: 3.5rem 1.25rem;
-    }
-
-    .header-inner,
-    main,
-    footer {
-      width: min(100% - 2.5rem, var(--max-width));
-      margin-inline: auto;
-    }
-
-    h1,
-    h2,
-    h3 {
-      line-height: 1.2;
-    }
-
-    h1 {
-      margin: 0 0 0.75rem;
-      font-size: clamp(2rem, 6vw, 3.5rem);
-    }
-
-    .subtitle {
-      max-width: 720px;
-      margin: 0;
-      font-size: clamp(1.05rem, 2.5vw, 1.3rem);
-      color: #f3f4f6;
-    }
-
-    nav {
-      margin-top: 1.75rem;
-    }
-
-    nav ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    nav a {
-      display: inline-block;
-      padding: 0.55rem 0.9rem;
-      border: 1px solid #d1d5db;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 0.35rem;
-    }
-
-    nav a:hover {
-      background: #fff;
-      color: var(--text);
-    }
-
-    main {
-      padding-block: 2.5rem;
-    }
-
-    section {
-      padding-block: 2rem;
-      border-bottom: 1px solid var(--border);
-      scroll-margin-top: 1rem;
-    }
-
-    section:last-child {
-      border-bottom: 0;
-    }
-
-    h2 {
-      margin-top: 0;
-      font-size: 1.9rem;
-    }
-
-    h3 {
-      margin-bottom: 0.35rem;
-      font-size: 1.25rem;
-    }
-
-    p {
-      max-width: 78ch;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.25rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 0.6rem;
-      padding: 1.25rem;
-    }
-
-    .card ul {
-      margin-bottom: 0;
-      padding-left: 1.25rem;
-    }
-
-    .status {
-      display: inline-block;
-      margin: 0.25rem 0 1rem;
-      padding: 0.3rem 0.65rem;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      font-weight: 700;
-      background: #fff;
-    }
-
-    footer {
-      padding-block: 2rem 3rem;
-      color: var(--muted);
-    }
-
-    @media (max-width: 700px) {
-      header {
-        padding-block: 2.5rem;
-      }
-
-      .header-inner,
-      main,
-      footer {
-        width: min(100% - 1.5rem, var(--max-width));
-      }
-
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      nav ul {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      nav a {
-        text-align: center;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-    }
-  </style>
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <header>
-    <div class="header-inner">
-      <h1>Cybersecurity &amp; IT</h1>
-      <p class="subtitle">
-        Cybersecurity and Criminal Justice student with hands-on experience in
-        IT support, hardware repair, device deployment, and SQL database development.
-      </p>
-
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#project">Project</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <section id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
-      <p>
-        I am currently studying Cybersecurity and Criminal Justice at a university.
-        I am in my second year of university coursework and have junior standing
-        in the university directory because of significant credits earned in high school.
-      </p>
-      <p>
-        My hands-on experience includes a four-month IT assistance internship supporting
-        a school district, where I worked as part of a three-person support team and
-        independently handled large-scale device imaging. I also completed a three-month
-        sports records database internship and have eight years of farm work experience.
-      </p>
-    </section>
-
-    <section id="skills" aria-labelledby="skills-heading">
-      <h2 id="skills-heading">Skills</h2>
-
-      <div class="grid">
-        <article class="card">
-          <h3>Programming</h3>
-          <ul>
-            <li>Python</li>
-            <li>SQL</li>
-            <li>Java</li>
-            <li>JavaScript</li>
-            <li>C++</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <h3>Databases</h3>
-          <ul>
-            <li>Database creation and organization</li>
-            <li>Historical data migration</li>
-            <li>pgAdmin 4</li>
-            <li>SQL</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <h3>IT Support &amp; Hardware</h3>
-          <ul>
-            <li>Computer setup and imaging</li>
-            <li>Laptop and iPad setup/imaging</li>
-            <li>Hardware troubleshooting</li>
-            <li>Physical laptop repair</li>
-            <li>Printer troubleshooting</li>
-            <li>Classroom technology troubleshooting</li>
-            <li>Device decommissioning and parts recovery</li>
-          </ul>
-        </article>
-
-        <article class="card">
-          <h3>Networking &amp; Tools</h3>
-          <ul>
-            <li>Ethernet cable end wiring</li>
-            <li>Local-network switch use for wiping and imaging</li>
-            <li>USB thumb-drive-based imaging workflows</li>
-            <li>Server-rack physical cleaning</li>
-            <li>Microsoft Office</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section id="project" aria-labelledby="project-heading">
-      <h2 id="project-heading">Project</h2>
-
-      <article class="card">
-        <h3>College Sports Records Database</h3>
-        <span class="status">Status: Planned for future official website use</span>
-
-        <ul>
-          <li>Converted a spreadsheet of college sports records dating back to the 1970s into a database.</li>
-          <li>Used SQL and Python for the database project.</li>
-          <li>Retrieved missing records from the COVID-era period through the end of the 2025–2026 season.</li>
-          <li>Developed the database using pgAdmin 4.</li>
-          <li>The database is planned to replace the college's current record-keeping methods.</li>
-          <li>The planned website use would make the records publicly viewable.</li>
-        </ul>
-      </article>
-    </section>
-  </main>
-
-  <footer>
-    <p>Built from provided professional and academic facts only.</p>
-  </footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of a Cybersecurity and Criminal Justice student: AI projects, IT support and database work.">
+<title>Portfolio | Cybersecurity and IT</title><style>
+:root{--bg:#fff;--surface:#f3f4f6;--text:#111827;--muted:#374151;--border:#6b7280;--accent:#0f3d7a;--focus:#b45309}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;overflow-wrap:anywhere}
+a{color:var(--accent);font-weight:700}a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.5rem 1rem}.skip:focus{top:1rem}
+header{background:var(--text);color:#fff;padding:3rem 0}
+.wrap{width:min(100% - 2rem,960px);margin-inline:auto}
+h1,h2,h3{line-height:1.2}h1{margin:0 0 .75rem;font-size:clamp(2rem,6vw,3.25rem)}
+nav{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+nav a{color:#fff;border:1px solid #d1d5db;border-radius:.35rem;padding:.55rem .9rem;text-decoration:none}
+section{padding-block:2rem;border-bottom:1px solid var(--border)}
+p,li{max-width:75ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.25rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:.6rem;padding:1.25rem}
+.thumb{display:grid;place-items:center;aspect-ratio:16/9;border:2px dashed var(--border);background:#fff;text-align:center;padding:1rem}
+img,video{max-width:100%;height:auto}figure{margin:1rem 0}
+.todo{background:#fef3c7;padding:0 .2em}
+footer{padding-block:2rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap"><h1><span class="todo">[Your name]</span></h1><p>Cybersecurity and Criminal Justice student with hands-on experience in IT support, hardware repair, device deployment and SQL database development.</p><nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#resume">Resume and contact</a></nav></div></header>
+<main id="main" class="wrap">
+<section id="about"><h2>About</h2>
+<p>I’m a second-year Cybersecurity and Criminal Justice student at Alvernia, with junior standing from credits earned in high school. I’m interested in <span class="todo">[field or goal]</span>.</p>
+<p>My experience includes a four-month IT assistance internship with a school district, where I worked on a three-person support team and independently handled large-scale device imaging. I also completed a three-month sports records database internship and have eight years of farm work experience.</p>
+<h3>How I use AI</h3>
+<p>In AI 101, I <span class="todo">[built / designed / tested which 2–3 projects]</span>. I use tools like <span class="todo">[tools]</span> to <span class="todo">[draft / build / brainstorm]</span>, and I <span class="todo">[check sources / test everything / keep a log]</span>. I don’t <span class="todo">[paste private information / present AI work as my own without saying so]</span>. I’m looking for <span class="todo">[internship / research / clubs / roles]</span>.</p></section>
+<section id="projects"><h2>Projects</h2><div class="grid"><article class="card"><img src="images/game-thumb.jpg" alt="Wizard vs. Spiders boss fight: a wizard with two orbs surrounded by spiders, with a giant boss spider on the left" width="1200" height="662"><h3><a href="#game">Wizard vs. Spiders</a></h3><p>Survive spider swarms as an auto-casting wizard, then defeat the boss.</p></article><article class="card"><img src="images/flight-thumb.jpg" alt="Flight Lab: flight controls beside a satellite view with a grid and a yellow simulated flight marker" width="1200" height="636"><h3><a href="#p2">Flight Lab</a></h3><p>A 3D globe where you steer a simulated moving marker.</p></article><article class="card"><img src="images/songfinder-thumb.jpg" alt="Song Finder page with a genre list, a search box and a list of popular songs" width="1200" height="767"><h3><a href="#p3">Song Finder</a></h3><p>A prototype that suggests songs from the same genre as ones you enter.</p></article></div></section>
+<section id="game"><h2>Wizard vs. Spiders</h2><p><a href="https://evanbeitler.github.io/PlayableGame/">Play it</a> (works on computer and mobile)</p><video controls muted playsinline preload="metadata" poster="images/game-thumb.jpg" width="1280" height="724" aria-label="Gameplay clip of Wizard vs. Spiders"><source src="media/game_clip_small.mp4" type="video/mp4"></video><h3>My pipeline</h3><img src="images/game-gdd.png" alt="Game design document for Wizard vs. Spiders showing the platform, core loop, controls and win and lose rules" width="1218" height="712"><figure><img src="images/game-before.jpg" alt="Earlier version: a wizard, one orb and a lightning bolt on a plain green checkerboard" width="1276" height="733"><figcaption>Before: an earlier version with a plain checkerboard floor.</figcaption></figure><figure><img src="images/game-thumb.jpg" alt="Later version: detailed grass, stone walls, two orbs and a large boss spider" width="1200" height="662"><figcaption>After: a few versions later, with the finished artwork.</figcaption></figure><h3>Overview</h3><p>Wizard vs. Spiders is a browser survival game for casual players. You move a wizard around a walled arena while two weapons fire automatically, then fight a boss spider. A run takes about two to three minutes.</p><h3>My role</h3><p>I came up with the game and its idea, made the design decisions and handled the balancing. Claude did the coding and the art. I tested the game, and one other person played it and gave feedback.</p><h3>Process</h3><p>I started with a game design document, then built and revised the game with Claude until the design document reached version 39. The biggest problem was balance. Early versions were nearly impossible, and nobody beat them in testing. I struggled to get the ending to feel neither too easy nor too hard, so I asked Claude for balancing advice and accepted its recommendations. My tester’s feedback was mainly about hitboxes. He advised fixing the boss’s hitbox because it didn’t line up with its shadow, and I changed it from a circle to an oval so it matches the shadow and the 2.5D look.</p><h3>AI use</h3><p>Claude wrote the code and created the art, and in one case advised me on balancing. The idea and design decisions were mine. I checked its work by playing the game and judging how it felt. I also turned down some of Claude’s art before settling on the final look.</p><h3>Result</h3><p>The game is live, supports mobile and has three scripted waves, kill-based weapon upgrades and a multi-phase boss. Early versions were never beaten in testing. My tester and I have now both beaten it.</p><h3>What I’d do next</h3><p>I would add sound effects, which the game doesn’t have yet, and keep tuning the difficulty around the 1:30 wave and the boss’s second phase.</p></section><section id="p2"><h2>Flight Lab</h2><p><a href="https://evanbeitler.github.io/FlightSimLab/">View the project</a></p><h3>Overview</h3><p>Flight Lab is a small interactive 3D globe, built with CesiumJS for AI 101, where you steer a moving marker by changing its heading, speed and height. It is a teaching demo, not a flight simulator or navigation tool.</p><h3>My role</h3><p>Starting from the AI 101 starter code, I added the Slow Tour feature, the satellite imagery setup and the documentation, with help from Claude.</p><h3>Process</h3><p>Slow Tour flies at 30 m/s and 300 m high so the scene is easy to follow. I tested Slow Tour and it worked correctly. A peer reviewer found that going back to normal flight did not restore the normal speed unless Reset was clicked. That problem is now fixed.</p><h3>AI use</h3><p>I used Claude, along with prompts provided for the assignment, to help with the Slow Tour feature, imagery setup and documentation. I checked the work by testing Slow Tour.</p><h3>Result</h3><p>The app is live, with flight controls, a numeric readout and a test page that runs 10 checks on the movement math. Movement is simplified: there is no lift, drag or collision, and the terrain is flat.</p><h3>What I’d do next</h3><p>I would add banking and pitch so the movement feels more like flying.</p></section><section id="p3"><h2>Song Finder</h2><p><a href="https://evanbeitler.github.io/ai101midterm/">View the project</a></p><h3>Overview</h3><p>Song Finder is an early prototype for music lovers who are tired of the same playlist. You enter songs or artists, and it shows the detected genre and up to 8 other songs, with links to search Spotify, YouTube Music or Apple Music.</p><h3>My role</h3><p>I spot-checked the AI-generated song data. I also decided to add the Top 5 genres panel.</p><h3>Process</h3><p>I built a first version with Claude, with two main features: genre recommendations and browse panels. One change I made was adding that panel on the left to help fill blank space.</p><h3>AI use</h3><p>The project was built with Claude, which also generated the sample song data that I spot-checked. No AI runs inside the page yet.</p><h3>Result</h3><p>The prototype is live. It recognizes a sample list of 40 songs in 5 genres, so anything else shows a “not in the sample data” message. The popular songs list is a sample, not a live chart.</p><h3>What I’d do next</h3><p>I would expand the database beyond its current 40 songs and add more genres and options for niche artists, since I listen to niche music myself.</p></section>
+<section id="database"><h2>College sports records database</h2><p>Planned for future official website use.</p><ul><li>Converted a spreadsheet of college sports records dating back to the 1970s into a database.</li><li>Used SQL, Python and pgAdmin 4.</li><li>Retrieved missing records from the COVID-era period through the end of the 2025–2026 season.</li><li>The database is planned to replace the college’s current record-keeping methods and make records publicly viewable.</li></ul></section>
+<section id="skills"><h2>Skills</h2><div class="grid"><article class="card"><h3>Programming</h3><p>Python, SQL, Java, JavaScript, C++</p></article><article class="card"><h3>Databases</h3><p>Database creation and organization, historical data migration, pgAdmin 4, SQL</p></article><article class="card"><h3>IT support and hardware</h3><p>Computer, laptop and iPad setup and imaging; hardware and printer troubleshooting; laptop repair; classroom technology; device decommissioning and parts recovery</p></article><article class="card"><h3>Networking and tools</h3><p>Ethernet cable end wiring, local-network switch imaging, USB imaging workflows, server rack cleaning, Microsoft Office</p></article></div></section>
+<section id="resume"><h2>Resume and contact</h2><ul><li>Designed and balanced Wizard vs. Spiders, a browser survival game coded with Claude, and refined its boss hitbox after peer feedback.</li><li>Added a Slow Tour mode to a CesiumJS flight lab with help from Claude, tested it, and resolved a speed reset problem found in peer review.</li><li>Built a Song Finder prototype with Claude that suggests songs by genre from a 40-song sample list that I spot-checked.</li></ul><p>Contact: <span class="todo">[school email or LinkedIn link]</span></p></section>
+</main><footer class="wrap"><p><span class="todo">[Your name]</span></p></footer></body></html>
